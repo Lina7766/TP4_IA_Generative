@@ -1,0 +1,5 @@
+Bonjour à tous. Les réseaux de neurones apprennent des représentations utiles à partir de données.
+Un Transformer utilise l'attention pour mettre en relation les éléments d'une séquence.
+GPT prédit le prochain caractère à partir du contexte précédent.
+BERT utilise le contexte à gauche et à droite pour reconstruire les mots masqués.
+Dans ce TP, nous comparons les RNN, les LSTM, les Transformateurs, GPT et BERT.
